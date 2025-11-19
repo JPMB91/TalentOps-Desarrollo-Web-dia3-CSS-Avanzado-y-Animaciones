@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <header>
+      <button id="boton-hamburguesa">
+        <span>&#9776;</span>
+      </button>
+
+      <button id="theme-toggle">🌙</button>
+      <nav id="menu-hamburguesa">
+        <ul id="nav-links">
+          <li><a href="#Inicio">Inicio</a></li>
+          <li><a href="#Usuarios">Usuarios</a></li>
+          <li><a href="#Cuenta">Cuenta</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Panel administrativo</h1>
+
+      <section id="graficos">
+        <div class="chart-card">
+          <h3>Ventas Mensuales</h3>
+          <div class="chart-container">
+            <div class="bar-chart">
+              <div class="bar" data-value="10"></div>
+              <div class="bar" data-value="40"></div>
+              <div class="bar" data-value="30"></div>
+              <div class="bar" data-value="36"></div>
+              <div class="bar" data-value="23"></div>
+            </div>
+            <div class="bar-labels">
+              <span>Jul</span>
+              <span>Ago</span>
+              <span>Sep</span>
+              <span>Oct</span>
+              <span>Nov</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3>Usuarios Activos</h3>
+          <div class="chart-container">
+            <div class="chart-pie-wrapper">
+              <div class="chart-pie"></div>
+              <div class="chart-legend">
+                <div class="legend-item">
+                  <span class="legend-color-red"></span>
+                  <span>Categoria A 23%</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-color-blue"></span>
+                  <span>Categoria B 42%</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-color-orange"></span>
+                  <span>Categoria C 35%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Mí Dashboard</p>
+    </footer>
+    
+    <script src="/script.js"></script>
+  </body>
+</html>
